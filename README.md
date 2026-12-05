@@ -118,7 +118,7 @@ From the project directory, run:
 python -m unittest discover tests -v
 ```
 
-**Submission verification:** All **25 tests passed** in the local run. The suite checks common-password and pattern detection, score bounds and categories, the repeat cap at and below its threshold, and whether feedback omits matched password components. The suite exercises the analyzer and does not require a graphical desktop.
+**Submission verification:** All 25 unit tests passed locally on Python 3.15 and through GitHub Actions on Python 3.12 and 3.13. The tests cover common-password detection, predictable patterns, score limits, strength categories, repeated blocks, and password privacy. The test suite focuses on the analyzer logic and does not require a graphical desktop.
 
 ### GitHub Actions
 
