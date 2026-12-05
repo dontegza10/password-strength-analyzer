@@ -147,4 +147,4 @@ These results were generated with the current analyzer using example inputs.
 
 ## Use of AI
 
-Claude (Anthropic) was used as an AI assistant in writing, testing and debugging during project development. OpenAI Codex was used to update the project and in preparation of this README so they align with project requirements.
+Claude (Anthropic) was used as an AI assistant in writing, testing and debugging during project development. OpenAI Codex was used to update the project.
